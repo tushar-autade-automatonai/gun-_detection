@@ -1,0 +1,11 @@
+path: /home/tusharautade/Downloads/guns.yolov11
+train: train/images
+val: valid/images
+nc: 6
+names:
+  0: grenade           # Blue boxes in your image
+  1: gun               # Light blue boxes
+  2: knife             # White boxes
+  3: handgun           # Greenish boxes
+  4: weapon-accessory  # Verify these
+  5: other             # Verify these

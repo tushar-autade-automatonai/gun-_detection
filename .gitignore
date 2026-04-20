@@ -1,0 +1,52 @@
+# virtual env
+.venv/
+
+# datasets
+datasets/
+train/
+valid/
+test/
+
+# models
+*.pt
+*.onnx
+*.weights
+
+# logs
+*.log
+
+# notebooks cache
+.ipynb_checkpoints/# YOLO datasets
+train/
+valid/
+test/
+datasets/
+*.jpg
+*.png
+*.mp4
+*.avi
+
+# models
+*.pt
+*.weights
+*.onnx
+
+# cache
+__pycache__/
+*.cache
+
+# venv
+.venv/.venv/
+__pycache__/
+*.pyc
+runs/
+datasets/
+*.pt
+*.weights
+*.onnx
+*.engine
+yolo*
+*.jpg
+*.png
+*.mp4
+*.avi
